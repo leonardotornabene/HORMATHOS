@@ -72,6 +72,8 @@ Every folder opens with a short page that says what it holds, why it is there an
 
 ## Reproduce
 
+To download or cite the archived materials for the final campaign, use Leonardo Tornabene (2026), *HORMATHOS — Reproducibility package*, Zenodo, [10.5281/zenodo.24697283](https://doi.org/10.5281/zenodo.24697283).
+
 Use the [reproduction guide](results/README.md#reproduce-the-published-campaign) to verify the release files or rerun the experiment from `hormathos-v5-evidence`. The [corpus guide](data/README.md#getting-the-corpus) identifies the three pinned Greek input files.
 
 ## Licences
